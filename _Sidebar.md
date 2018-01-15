@@ -1,1 +1,1 @@
-[Home](/kuboja/fcs-vscode/wiki)
+[Home](home)
